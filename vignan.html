@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+        #main{
+            width:100%;
+            height:900px;
+            border:2px solid black;
+            padding:20px;
+            background-color: rgb(247, 246, 246);
+        }
+        #boxes{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            grid-template-rows:repeat(2,1fr);
+            gap:100px 60px;
+            padding:20px;
+        }
+        #boxes>div{
+            border:2px solid black;
+            height:180px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            
+            text-align:center;
+        }
+        #boxes>div:hover{
+            color:white;
+            background-color: rgb(181, 50, 50);
+            cursor:pointer;
+        }
+        #boxes>div:hover a{
+            color: white;
+        }
+       
+        #boxes>div>a{
+            color: rgb(181, 50, 50);
+        }
+        #main>div>h1{
+            color: rgb(181, 50, 50);
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div>
+            <h1>Under Graduate Program</h1>
+        </div>
+        <hr>
+        <div id="boxes">
+            <div>
+                <h2>BTech in AI and ML</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Cyber Security</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Data Science</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Software Engineering</h2>
+                <a href="#">view program</a>
+            </div>
+
+            <div>
+                <h2>BTech in Cloud Computing</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Full Stack Development</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Blockchain Technology</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Internet of Things</h2>
+                <a href="#">view program</a>
+            </div>
+
+             <div>
+                <h2>BTech in Cloud Computing</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Full Stack Development</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Blockchain Technology</h2>
+                <a href="#">view program</a>
+            </div>
+            <div>
+                <h2>BTech in Internet of Things</h2>
+                <a href="#">view program</a>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
